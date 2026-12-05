@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/banner-gold.svg" alt="Bilhaq Zouvary — Full-stack Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/banner-gold.svg" alt="Bilhaq Zouvary — Cyber Security Analyst" width="100%" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FFD700&center=true&vCenter=true&width=620&lines=Full-stack+developer;Building+web+apps+%26+developer+tools;Turning+ideas+into+working+products;Always+learning+something+new" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FFD700&center=true&vCenter=true&width=620&lines=Cyber+Security+Analyst;Web+Application+Security;Vulnerability+Assessment+%26+Exploitation;Always+learning+something+new" alt="Typing SVG" />
   </a>
 </div>
 
@@ -18,11 +18,11 @@
 
 ## 👋 About me
 
-I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys looking for web risk, web exploitation. I care about the details — from the first line of code to the final pixel — and I learn best by building real things.
+I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys hunting web vulnerabilities, assessing risk, and turning findings into clear, actionable reports. I care about the details — from the first recon step to the final remediation — and I learn best by breaking things apart to understand how they work.
 
-- 🔭 Currently building **BehindCode**, an interactive Java execution visualizer.
-- 🌱 Exploring **developer tools, system design, and AI-assisted workflows**.
-- 💬 Ask me about **React, Next.js, Spring Boot, or offline-first PWAs**.
+- 🔐 Currently focused on **web application security, risk assessment, and exploitation labs**.
+- 🌱 Exploring **vulnerability research, secure coding, and AI-assisted workflows**.
+- 💬 Ask me about **web security, OWASP Top 10, or secure development**.
 - 📫 Reach me at **[billibilhaq@gmail.com](mailto:billibilhaq@gmail.com)**.
 
 <br/>
@@ -33,7 +33,7 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys l
 | :--- | :--- | :--- |
 | **[BehindCode](https://github.com/bilhaqschrodinger/behindcode)** | Interactive Java education platform that visualizes variables, stack frames, and heap objects with a live JDI tracer. | `React` `Spring Boot` `Docker` |
 | **[kasir-standsimple](https://github.com/bilhaqschrodinger/kasir-standsimple)** | Offline-first PWA cashier for food stands and bazaars, with Excel export and backup/restore. | `JavaScript` `IndexedDB` `PWA` |
-| **[Mikiro](https://github.com/bilhaqschrodinger/Mikiro)** | Full-stack Next.js app with authentication and a PostgreSQL database. | `Next.js` `Prisma` `NextAuth` |
+| **[Mikiro](https://github.com/bilhaqschrodinger/Mikiro)** | Next.js app with authentication and a PostgreSQL database. | `Next.js` `Prisma` `NextAuth` |
 | **[HanziKu](https://github.com/bilhaqschrodinger/hanziku)** | Interactive Hanzi memorization app with 6 practice modes and progress tracking. | `Vanilla JS` `Web Speech API` |
 | **[WebsiteLearn](https://github.com/bilhaqschrodinger/WebsiteLearn)** | Step-by-step interactive site about how websites are built. | `Next.js` `TypeScript` `Tailwind` |
 | **[Kalkulator-Waris](https://github.com/bilhaqschrodinger/Kalkulator-Waris)** | Islamic inheritance (faraid) calculator. | `JavaScript` |
