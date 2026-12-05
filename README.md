@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/banner-gold.svg" alt="Bilhaq Zouvary â€” Full-stack Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/banner-gold.svg" alt="Bilhaq Zouvary — Full-stack Developer" width="100%" />
 </div>
 
 <div align="center">
@@ -16,18 +16,18 @@
 
 <br/>
 
-## ðŸ‘‹ About me
+## 👋 About me
 
-I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys looking for web risk, web exploitation. I care about the details â€” from the first line of code to the final pixel â€” and I learn best by building real things.
+I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys looking for web risk, web exploitation. I care about the details — from the first line of code to the final pixel — and I learn best by building real things.
 
-- ðŸ”­ Currently building **BehindCode**, an interactive Java execution visualizer.
-- ðŸŒ± Exploring **developer tools, system design, and AI-assisted workflows**.
-- ðŸ’¬ Ask me about **React, Next.js, Spring Boot, or offline-first PWAs**.
-- ðŸ“« Reach me at **[billibilhaq@gmail.com](mailto:billibilhaq@gmail.com)**.
+- 🔭 Currently building **BehindCode**, an interactive Java execution visualizer.
+- 🌱 Exploring **developer tools, system design, and AI-assisted workflows**.
+- 💬 Ask me about **React, Next.js, Spring Boot, or offline-first PWAs**.
+- 📫 Reach me at **[billibilhaq@gmail.com](mailto:billibilhaq@gmail.com)**.
 
 <br/>
 
-## ðŸš€ Featured work
+## 🚀 Featured work
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -40,7 +40,7 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys l
 
 <br/>
 
-## ðŸ§° Tech stack
+## 🧰 Tech stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,spring,tailwind,postgres,docker,opencv,git,prisma,vercel&theme=dark&perline=7" alt="Tech stack" />
@@ -48,7 +48,7 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys l
 
 <br/>
 
-## ðŸ† Trophy cabinet & stats
+## 🏆 Trophy cabinet & stats
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/trophy-gold.svg" alt="GitHub achievements: 14 repositories, 2 stars, 4 followers, 4 languages" width="100%" />
@@ -60,7 +60,7 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys l
 
 <br/>
 
-## ðŸ Contribution snake
+## 🐍 Contribution snake
 
 <div align="center">
   <picture>
@@ -72,7 +72,7 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys l
 
 <br/>
 
-## ðŸ¤ Let's connect
+## 🤝 Let's connect
 
 <div align="center">
   <a href="https://www.linkedin.com/in/bilhaq-zouvary-brahmantya-jatmiko-448141293/"><img src="https://img.shields.io/badge/LinkedIn-D4AF37?style=for-the-badge&logo=linkedin&logoColor=0D1117" alt="LinkedIn"/></a>
