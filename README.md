@@ -48,23 +48,14 @@ I'm **Bilhaq**, a full-stack developer from **Malang, Indonesia** who enjoys tur
 
 <br/>
 
-## 📊 GitHub analytics
+## 🏆 Trophy cabinet & stats
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bilhaqschrodinger&theme=gruvbox&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=1&column=7" alt="GitHub trophies" />
+  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/achievements-gold.svg" alt="GitHub achievements: 14 repositories, 2 stars, 4 followers, 4 languages" width="100%" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bilhaqschrodinger&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=FFD700&icon_color=D4AF37&text_color=E6E6E6&border_color=3D2E00" alt="GitHub stats"/>
   <img height="165" src="https://streak-stats.demolab.com?user=bilhaqschrodinger&hide_border=true&background=0D1117&stroke=3D2E00&ring=FFD700&fire=F5C518&currStreakNum=FFFFFF&currStreakLabel=FFD700&sideNums=FFFFFF&sideLabels=E6E6E6&dates=8B949E" alt="GitHub streak"/>
-</div>
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilhaqschrodinger&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FFD700&text_color=E6E6E6&border_color=3D2E00" alt="Top languages"/>
-</div>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bilhaqschrodinger&bg_color=0D1117&color=FFD700&line=D4AF37&point=F5C518&area=true&hide_border=true" alt="Activity graph"/>
 </div>
 
 <br/>
