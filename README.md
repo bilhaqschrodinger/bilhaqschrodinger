@@ -18,7 +18,7 @@
 
 ## 👋 About me
 
-I'm **Bilhaq**, a full-stack developer from **Malang, Indonesia** who enjoys turning ideas into clean, working products. I care about the details — from the first line of code to the final pixel — and I learn best by building real things.
+I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys looking for web risk, web exploitation. I care about the details — from the first line of code to the final pixel — and I learn best by building real things.
 
 - 🔭 Currently building **BehindCode**, an interactive Java execution visualizer.
 - 🌱 Exploring **developer tools, system design, and AI-assisted workflows**.
