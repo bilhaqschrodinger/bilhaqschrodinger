@@ -1,0 +1,59 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bilhaq Zouvary - Full-stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0B0F"/>
+      <stop offset="0.5" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#0B0B0F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFE9A8"/>
+      <stop offset="0.35" stop-color="#FFD700"/>
+      <stop offset="0.7" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFD700" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(950 150) rotate(90) scale(360)">
+      <stop stop-color="#FFD700" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFD700" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 20) rotate(45) scale(300)">
+      <stop stop-color="#D4AF37" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#FFD700" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <circle cx="950" cy="150" r="360" fill="url(#glow)"/>
+  <circle cx="120" cy="20" r="300" fill="url(#glow2)"/>
+
+  <!-- left accent bar -->
+  <rect x="64" y="92" width="3" height="116" rx="1.5" fill="url(#gold)"/>
+
+  <text x="92" y="112" fill="#D4AF37" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="5">FULL-STACK DEVELOPER</text>
+  <text x="88" y="172" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">Bilhaq <tspan fill="url(#gold)">Zouvary</tspan></text>
+  <text x="90" y="206" fill="#A3A3A3" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400">Building web apps, developer tools, and interactive learning experiences.</text>
+
+  <!-- gold monogram ring -->
+  <g transform="translate(980,150)">
+    <circle r="92" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.35"/>
+    <circle r="70" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.25" stroke-dasharray="3 7"/>
+    <circle r="92" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="40 538" opacity="0.9">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="92" fill="none" stroke="url(#gold)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="20 558" opacity="0.5">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="20" text-anchor="middle" fill="url(#gold)" font-family="'Segoe UI', Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="2">BZ</text>
+  </g>
+
+  <!-- bottom line -->
+  <rect x="0" y="298" width="1200" height="2" fill="url(#goldLine)"/>
+</svg>

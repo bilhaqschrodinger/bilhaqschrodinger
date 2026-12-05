@@ -1,0 +1,11 @@
+<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="footer">
+  <defs>
+    <linearGradient id="fgrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B8860B"/>
+      <stop offset="0.5" stop-color="#FFD700"/>
+      <stop offset="1" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 70 C 150 20 300 120 450 70 C 600 20 750 120 900 70 C 1050 20 1150 90 1200 70 L1200 120 L0 120 Z" fill="url(#fgrad)" opacity="0.16"/>
+  <path d="M0 90 C 150 50 300 130 450 90 C 600 50 750 130 900 90 C 1050 50 1150 110 1200 90 L1200 120 L0 120 Z" fill="url(#fgrad)" opacity="0.28"/>
+</svg>

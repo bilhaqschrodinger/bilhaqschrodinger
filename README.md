@@ -1,24 +1,24 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/banner.svg" alt="Bilhaq Zouvary — Full-stack Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/banner-gold.svg" alt="Bilhaq Zouvary — Full-stack Developer" width="100%" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Full-stack+developer;Building+web+apps+%26+developer+tools;Turning+ideas+into+working+products;Always+learning+something+new" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FFD700&center=true&vCenter=true&width=620&lines=Full-stack+developer;Building+web+apps+%26+developer+tools;Turning+ideas+into+working+products;Always+learning+something+new" alt="Typing SVG" />
   </a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/bilhaqschrodinger"><img src="https://img.shields.io/github/followers/bilhaqschrodinger?label=Followers&style=flat-square&color=22D3EE&labelColor=0D1117" alt="Followers"/></a>
-  <a href="https://github.com/bilhaqschrodinger?tab=repositories"><img src="https://img.shields.io/github/stars/bilhaqschrodinger?label=Stars&style=flat-square&color=F472B6&labelColor=0D1117" alt="Stars"/></a>
-  <a href="https://github.com/bilhaqschrodinger"><img src="https://komarev.com/ghpvc/?username=bilhaqschrodinger&label=Profile%20views&color=7C3AED&style=flat-square" alt="Profile views"/></a>
+  <a href="https://github.com/bilhaqschrodinger"><img src="https://img.shields.io/github/followers/bilhaqschrodinger?label=Followers&style=flat-square&color=F5C518&labelColor=0D1117" alt="Followers"/></a>
+  <a href="https://github.com/bilhaqschrodinger?tab=repositories"><img src="https://img.shields.io/github/stars/bilhaqschrodinger?label=Stars&style=flat-square&color=D4AF37&labelColor=0D1117" alt="Stars"/></a>
+  <a href="https://github.com/bilhaqschrodinger"><img src="https://komarev.com/ghpvc/?username=bilhaqschrodinger&label=Profile%20views&color=D4AF37&style=flat-square" alt="Profile views"/></a>
 </div>
 
 <br/>
 
 ## 👋 About me
 
-I'm **Bilhaq**, a full-stack developer from **Indonesia** who enjoys turning ideas into clean, working products. I care about the details — from the first line of code to the final pixel — and I learn best by building real things.
+I'm **Bilhaq**, a full-stack developer from **Malang, Indonesia** who enjoys turning ideas into clean, working products. I care about the details — from the first line of code to the final pixel — and I learn best by building real things.
 
 - 🔭 Currently building **BehindCode**, an interactive Java execution visualizer.
 - 🌱 Exploring **developer tools, system design, and AI-assisted workflows**.
@@ -51,16 +51,20 @@ I'm **Bilhaq**, a full-stack developer from **Indonesia** who enjoys turning ide
 ## 📊 GitHub analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bilhaqschrodinger&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=22D3EE&text_color=C9D1D9&border_color=30363D" alt="GitHub stats"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=bilhaqschrodinger&hide_border=true&background=0D1117&stroke=30363D&ring=7C3AED&fire=22D3EE&currStreakNum=FFFFFF&currStreakLabel=22D3EE&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=bilhaqschrodinger&theme=gruvbox&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=1&column=7" alt="GitHub trophies" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilhaqschrodinger&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=C9D1D9" alt="Top languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bilhaqschrodinger&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=FFD700&icon_color=D4AF37&text_color=E6E6E6&border_color=3D2E00" alt="GitHub stats"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=bilhaqschrodinger&hide_border=true&background=0D1117&stroke=3D2E00&ring=FFD700&fire=F5C518&currStreakNum=FFFFFF&currStreakLabel=FFD700&sideNums=FFFFFF&sideLabels=E6E6E6&dates=8B949E" alt="GitHub streak"/>
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bilhaqschrodinger&bg_color=0D1117&color=22D3EE&line=7C3AED&point=F472B6&area=true&hide_border=true" alt="Activity graph"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilhaqschrodinger&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FFD700&text_color=E6E6E6&border_color=3D2E00" alt="Top languages"/>
+</div>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bilhaqschrodinger&bg_color=0D1117&color=FFD700&line=D4AF37&point=F5C518&area=true&hide_border=true" alt="Activity graph"/>
 </div>
 
 <br/>
@@ -80,10 +84,13 @@ I'm **Bilhaq**, a full-stack developer from **Indonesia** who enjoys turning ide
 ## 🤝 Let's connect
 
 <div align="center">
-  <a href="mailto:billibilhaq@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/bilhaqschrodinger"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/bilhaq-zouvary-brahmantya-jatmiko-448141293/"><img src="https://img.shields.io/badge/LinkedIn-D4AF37?style=for-the-badge&logo=linkedin&logoColor=0D1117" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/billrizzz/"><img src="https://img.shields.io/badge/Instagram-D4AF37?style=for-the-badge&logo=instagram&logoColor=0D1117" alt="Instagram"/></a>
+  <a href="https://www.tiktok.com/@neptfor"><img src="https://img.shields.io/badge/TikTok-D4AF37?style=for-the-badge&logo=tiktok&logoColor=0D1117" alt="TikTok"/></a>
+  <a href="mailto:billibilhaq@gmail.com"><img src="https://img.shields.io/badge/Email-D4AF37?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="Email"/></a>
+  <a href="https://github.com/bilhaqschrodinger"><img src="https://img.shields.io/badge/GitHub-D4AF37?style=for-the-badge&logo=github&logoColor=0D1117" alt="GitHub"/></a>
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/footer.svg" alt="footer" width="100%" />
+  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/footer-gold.svg" alt="footer" width="100%" />
 </div>
