@@ -40,6 +40,16 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys h
 
 <br/>
 
+## 📝 CTF write-ups
+
+Hands-on notes from capture-the-flag challenges — network forensics, incident investigation, and OSINT.
+
+| Event | Write-ups | Topics |
+| :--- | :--- | :--- |
+| **[POROS CTF — Inkubasi Week 2](https://github.com/bilhaqschrodinger/ctf-writeups)** | 5 challenges documented | `wireshark` `forensics` `osint` `malware analysis` |
+
+<br/>
+
 ## 🧰 Tech stack
 
 <div align="center">
