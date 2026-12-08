@@ -51,7 +51,7 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys h
 ## 🏆 Trophy cabinet & stats
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/trophy-gold.svg" alt="GitHub achievements: 14 repositories, 2 stars, 4 followers, 4 languages" width="100%" />
+  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/trophy-gold.svg" alt="GitHub achievements: 14 repositories, 2 stars, 4 followers, 4 primary languages" width="100%" />
 </div>
 
 <div align="center">
