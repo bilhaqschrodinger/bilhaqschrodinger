@@ -10,6 +10,7 @@
 
 <div align="center">
   <a href="https://github.com/bilhaqschrodinger"><img src="https://img.shields.io/github/followers/bilhaqschrodinger?label=Followers&style=flat-square&color=F5C518&labelColor=0D1117" alt="Followers"/></a>
+  <a href="https://github.com/bilhaqschrodinger?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbilhaqschrodinger&query=%24.public_repos&label=Repositories&logo=github&style=flat-square&color=D4AF37&labelColor=0D1117" alt="Repositories"/></a>
   <a href="https://github.com/bilhaqschrodinger?tab=repositories"><img src="https://img.shields.io/github/stars/bilhaqschrodinger?label=Stars&style=flat-square&color=D4AF37&labelColor=0D1117" alt="Stars"/></a>
   <a href="https://github.com/bilhaqschrodinger"><img src="https://komarev.com/ghpvc/?username=bilhaqschrodinger&label=Profile%20views&color=D4AF37&style=flat-square" alt="Profile views"/></a>
 </div>
@@ -40,6 +41,15 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys h
 
 <br/>
 
+## 🆕 Latest repositories
+
+_Otomatis diperbarui oleh GitHub Actions setiap hari — tidak perlu diedit manual._
+
+<!-- LATEST-REPOS:START -->
+<!-- LATEST-REPOS:END -->
+
+<br/>
+
 ## 📝 CTF write-ups
 
 Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web exploitation.
@@ -62,7 +72,7 @@ Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web ex
 ## 🏆 Trophy cabinet & stats
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/trophy-gold.svg" alt="GitHub achievements: 14 repositories, 2 stars, 4 followers, 4 primary languages" width="100%" />
+  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/trophy-gold.svg" alt="GitHub achievements: repositories, stars, followers, and language distribution" width="100%" />
 </div>
 
 <div align="center">

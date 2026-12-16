@@ -1,0 +1,49 @@
+name: Refresh Trophy Stats
+
+on:
+  schedule:
+    # tiap hari 03:17 UTC (10:17 WIB)
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/gen_trophy.py"
+      - ".github/workflows/trophy.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trophy-stats
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate trophy SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/gen_trophy.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/trophy-gold.svg README.md
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan, semua sudah paling baru."
+            exit 0
+          fi
+          git commit -m "chore: refresh trophy stats"
+          git push
