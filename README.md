@@ -46,6 +46,12 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys h
 _Otomatis diperbarui oleh GitHub Actions setiap hari — tidak perlu diedit manual._
 
 <!-- LATEST-REPOS:START -->
+- **[Scavenger_Hunt_Jungoo](https://github.com/bilhaqschrodinger/Scavenger_Hunt_Jungoo)** · Dec 16, 2026
+- **[belajar_marketing](https://github.com/bilhaqschrodinger/belajar_marketing)** — Website belajar marketing gratis dari nol untuk UMKM & seller online Indonesia (10 materi + Checklist PDF siap cetak) · Dec 15, 2026 · `HTML`
+- **[BATIDAO](https://github.com/bilhaqschrodinger/BATIDAO)** — Website Untuk Anggota Batidao Bersahaja · Nov 16, 2026 · `TypeScript`
+- **[Habit-TrackersBiBa](https://github.com/bilhaqschrodinger/Habit-TrackersBiBa)** — A standalone Windows desktop habit tracker app built with Electron and Express, featuring zero-login local multi-profile management and offline tracking · Oct 5, 2026 · `JavaScript`
+- **[Gesture-Sticker-Camera-OBS](https://github.com/bilhaqschrodinger/Gesture-Sticker-Camera-OBS)** — Camera OBS Dengan Berbagai Stiker Meme · Sep 30, 2026 · `Python`
+- **[My-Portfolio](https://github.com/bilhaqschrodinger/My-Portfolio)** — Website portofolio pribadi yang dibangun dengan React, Vite, dan Tailwind CSS · Jul 18, 2026 · `JavaScript`
 <!-- LATEST-REPOS:END -->
 
 <br/>
