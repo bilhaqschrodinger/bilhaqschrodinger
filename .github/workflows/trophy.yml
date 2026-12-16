@@ -58,23 +58,22 @@ jobs:
             git push
           } 2>&1 | tee -a trophy-run.log
 
-      - name: Record run log
-        if: always()
+      - name: Commit log when something failed
+        if: steps.gen.outcome == 'failure' || steps.commit.outcome == 'failure'
         run: |
           {
             echo ""
             echo "--- gen=${{ steps.gen.outcome }} commit=${{ steps.commit.outcome }} ---"
-            echo "commit sha: $(git rev-parse --short HEAD)"
             python -V 2>&1 || true
             git status --short || true
             git log --oneline -3 || true
-          } | tee -a trophy-run.log
-          git add trophy-run.log
+          } >> trophy-run.log
+          git add -f trophy-run.log
           git commit -m "chore: trophy run log [skip ci]" || true
           git push || true
 
       - name: Fail when generation or commit failed
         if: steps.gen.outcome == 'failure' || steps.commit.outcome == 'failure'
         run: |
-          echo "Lihat trophy-run.log di commit terakhir."
+          echo "Ada yang gagal. Detail ada di trophy-run.log."
           exit 1
