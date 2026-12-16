@@ -32,18 +32,49 @@ jobs:
           python-version: "3.12"
 
       - name: Regenerate trophy SVG
+        id: gen
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/gen_trophy.py
+        run: |
+          set -o pipefail
+          python scripts/gen_trophy.py 2>&1 | tee trophy-run.log
 
       - name: Commit if changed
+        id: commit
+        if: steps.gen.outcome == 'success'
+        continue-on-error: true
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/trophy-gold.svg README.md
-          if git diff --staged --quiet; then
-            echo "Tidak ada perubahan, semua sudah paling baru."
-            exit 0
-          fi
-          git commit -m "chore: refresh trophy stats"
-          git push
+          {
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/trophy-gold.svg README.md
+            git diff --staged --stat
+            if git diff --staged --quiet; then
+              echo "Tidak ada perubahan, semua sudah paling baru."
+              exit 0
+            fi
+            git commit -m "chore: refresh trophy stats"
+            git push
+          } 2>&1 | tee -a trophy-run.log
+
+      - name: Record run log
+        if: always()
+        run: |
+          {
+            echo ""
+            echo "--- gen=${{ steps.gen.outcome }} commit=${{ steps.commit.outcome }} ---"
+            echo "commit sha: $(git rev-parse --short HEAD)"
+            python -V 2>&1 || true
+            git status --short || true
+            git log --oneline -3 || true
+          } | tee -a trophy-run.log
+          git add trophy-run.log
+          git commit -m "chore: trophy run log [skip ci]" || true
+          git push || true
+
+      - name: Fail when generation or commit failed
+        if: steps.gen.outcome == 'failure' || steps.commit.outcome == 'failure'
+        run: |
+          echo "Lihat trophy-run.log di commit terakhir."
+          exit 1
