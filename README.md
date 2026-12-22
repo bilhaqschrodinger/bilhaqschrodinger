@@ -21,7 +21,7 @@
 
 <br/>
 
-## 👋 About me
+## <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/headings/about-me.svg" alt="About me" width="136" height="38" />
 
 I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys hunting web vulnerabilities, assessing risk, and turning findings into clear, actionable reports. I care about the details — from the first recon step to the final remediation — and I learn best by breaking things apart to understand how they work.
 
@@ -32,7 +32,7 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys h
 
 <br/>
 
-## <img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Rocket.png" width="26" height="26" alt="" /> Featured work
+## <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/headings/featured-work.svg" alt="Featured work" width="206" height="38" />
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys h
 
 <br/>
 
-## 🆕 Latest repositories
+## <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/headings/latest-repositories.svg" alt="Latest repositories" width="239" height="38" />
 
 _Otomatis diperbarui oleh GitHub Actions setiap hari — tidak perlu diedit manual._
 
@@ -60,7 +60,7 @@ _Otomatis diperbarui oleh GitHub Actions setiap hari — tidak perlu diedit manu
 
 <br/>
 
-## <img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Bug.png" width="26" height="26" alt="" /> CTF write-ups
+## <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/headings/ctf-writeups.svg" alt="CTF write-ups" width="201" height="38" />
 
 Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web exploitation.
 
@@ -71,7 +71,7 @@ Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web ex
 
 <br/>
 
-## 🧰 Tech stack
+## <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/headings/tech-stack.svg" alt="Tech stack" width="149" height="38" />
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,spring,tailwind,postgres,docker,opencv,git,prisma,vercel&theme=dark&perline=7" alt="Tech stack" />
@@ -83,7 +83,7 @@ Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web ex
 
 <br/>
 
-## 📊 Contribution graph
+## <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/headings/contribution-graph.svg" alt="Contribution graph" width="241" height="38" />
 
 <div align="center">
   <img src="https://ssr-contributions-svg.vercel.app/_/bilhaqschrodinger?chart=3dbar&gap=0.6&scale=2&flatten=2&animation=wave&animation_duration=4&animation_delay=0.06&animation_amplitude=24&animation_frequency=0.1&animation_wave_center=0_3&format=svg&weeks=34&theme=native" alt="Contribution Graph" width="100%" />
@@ -91,7 +91,7 @@ Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web ex
 
 <br/>
 
-## 💻 Terminal dashboard
+## <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/headings/terminal-dashboard.svg" alt="Terminal dashboard" width="255" height="38" />
 
 <div align="center">
   <img src="https://github-terminal-stats-card.vercel.app/api/card?username=bilhaqschrodinger" alt="Terminal Dashboard" width="420" />
@@ -99,7 +99,7 @@ Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web ex
 
 <br/>
 
-## 🏆 Trophy cabinet & stats
+## <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/headings/trophy-cabinet.svg" alt="Trophy cabinet &amp; stats" width="282" height="38" />
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/trophy.svg" alt="GitHub achievements: repositories, stars, followers, and language distribution" width="100%" />
@@ -107,7 +107,7 @@ Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web ex
 
 <br/>
 
-## 🐍 Contribution snake
+## <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/headings/contribution-snake.svg" alt="Contribution snake" width="243" height="38" />
 
 <div align="center">
   <picture>
@@ -119,7 +119,7 @@ Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web ex
 
 <br/>
 
-## <img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Hand%20Waving.gif" width="26" height="26" alt="" /> Let's connect
+## <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/headings/lets-connect.svg" alt="Let's connect" width="191" height="38" />
 
 <div align="center">
   <a href="https://www.linkedin.com/in/bilhaq-zouvary-brahmantya-jatmiko-448141293/"><img src="https://img.shields.io/badge/LinkedIn-F75C7E?style=for-the-badge&logo=linkedin&logoColor=0D1117" alt="LinkedIn"/></a>
