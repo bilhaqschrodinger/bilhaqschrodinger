@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Generate assets/trophy-gold.svg from live GitHub data.
+"""Generate assets/trophy.svg from live GitHub data.
 
 Runs inside GitHub Actions (.github/workflows/trophy.yml) so the numbers on the
 profile README never go stale. Requires no third-party packages.
@@ -18,7 +18,7 @@ import urllib.request
 
 USER = "bilhaqschrodinger"
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "..", "assets", "trophy-gold.svg")
+OUT = os.path.join(HERE, "..", "assets", "trophy.svg")
 README = os.path.join(HERE, "..", "README.md")
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
 
@@ -115,7 +115,7 @@ def build(repos_count, stars, followers, languages):
         f'xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{esc(aria)}">'
     )
     add(_DEFS)
-    add('<rect x="1" y="1" width="998" height="390" rx="18" fill="#0D1117" stroke="#3D2E00"/>')
+    add('<rect x="1" y="1" width="998" height="390" rx="18" fill="#0D1117" stroke="#3A2748"/>')
     add('<rect x="1" y="1" width="998" height="390" rx="18" fill="url(#glow)"/>')
     add(_HEADER)
 
@@ -186,7 +186,7 @@ def _card(x, value, label, spacing):
     num_x = x + 70
     return (
         f'<g>\n'
-        f'    <rect x="{x}" y="88" width="222" height="110" rx="14" fill="#0F0F14" stroke="#3D2E00"/>\n'
+        f'    <rect x="{x}" y="88" width="222" height="110" rx="14" fill="#0F0F14" stroke="#3A2748"/>\n'
         f'    <circle cx="{icon_cx}" cy="143" r="22" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.85"/>\n'
         f'    <polygon points="{star}" fill="url(#gold)"/>\n'
         f'    <text x="{num_x}" y="148" fill="url(#gold)" font-family="\'Segoe UI\', Arial, sans-serif" '
@@ -199,63 +199,64 @@ def _card(x, value, label, spacing):
 
 _DEFS = """  <defs>
     <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#FFE9A8"/>
-      <stop offset="0.35" stop-color="#FFD700"/>
-      <stop offset="0.7" stop-color="#D4AF37"/>
-      <stop offset="1" stop-color="#B8860B"/>
+      <stop stop-color="#FFD1DC"/>
+      <stop offset="0.35" stop-color="#F75C7E"/>
+      <stop offset="0.7" stop-color="#C026D3"/>
+      <stop offset="1" stop-color="#7C3AED"/>
     </linearGradient>
     <linearGradient id="goldLine" x1="32" y1="0" x2="968" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#D4AF37" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#FFD700" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#F75C7E" stop-opacity="0.55"/>
+      <stop offset="0.65" stop-color="#A855F7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 0) rotate(90) scale(420 500)">
-      <stop stop-color="#FFD700" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#FFD700" stop-opacity="0"/>
+      <stop stop-color="#F75C7E" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#F75C7E" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#FFF3B8"/><stop offset="0.42" stop-color="#FFD700"/><stop offset="1" stop-color="#9C7400"/>
+      <stop stop-color="#FFD1DC"/><stop offset="0.42" stop-color="#F75C7E"/><stop offset="1" stop-color="#9F1239"/>
     </linearGradient>
     <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#FFE0A8"/><stop offset="0.42" stop-color="#FFA726"/><stop offset="1" stop-color="#A85B00"/>
+      <stop stop-color="#A5F3FC"/><stop offset="0.42" stop-color="#38BDF8"/><stop offset="1" stop-color="#075985"/>
     </linearGradient>
     <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#FFC9B8"/><stop offset="0.42" stop-color="#FF7043"/><stop offset="1" stop-color="#A63A16"/>
+      <stop stop-color="#DDD6FE"/><stop offset="0.42" stop-color="#A855F7"/><stop offset="1" stop-color="#5B21B6"/>
     </linearGradient>
     <linearGradient id="b4" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#FFCBDD"/><stop offset="0.42" stop-color="#F06292"/><stop offset="1" stop-color="#A32451"/>
+      <stop stop-color="#F5D0FE"/><stop offset="0.42" stop-color="#E879F9"/><stop offset="1" stop-color="#86198F"/>
     </linearGradient>
     <linearGradient id="b5" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#E9C8F1"/><stop offset="0.42" stop-color="#BA68C8"/><stop offset="1" stop-color="#6D2C7A"/>
+      <stop stop-color="#A7F3D0"/><stop offset="0.42" stop-color="#34D399"/><stop offset="1" stop-color="#065F46"/>
     </linearGradient>
     <linearGradient id="b6" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#C9E6FD"/><stop offset="0.42" stop-color="#64B5F6"/><stop offset="1" stop-color="#165C9E"/>
+      <stop stop-color="#FDE68A"/><stop offset="0.42" stop-color="#FBBF24"/><stop offset="1" stop-color="#92400E"/>
     </linearGradient>
     <linearGradient id="b7" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#DCE4E8"/><stop offset="0.42" stop-color="#90A4AE"/><stop offset="1" stop-color="#455A64"/>
+      <stop stop-color="#E2E8F0"/><stop offset="0.42" stop-color="#94A3B8"/><stop offset="1" stop-color="#475569"/>
     </linearGradient>
 
     <radialGradient id="r1" cx="35%" cy="30%" r="75%">
-      <stop stop-color="#FFF9D6"/><stop offset="0.45" stop-color="#FFD700"/><stop offset="1" stop-color="#8A6600"/>
+      <stop stop-color="#FFF0F4"/><stop offset="0.45" stop-color="#F75C7E"/><stop offset="1" stop-color="#8A1730"/>
     </radialGradient>
     <radialGradient id="r2" cx="35%" cy="30%" r="75%">
-      <stop stop-color="#FFEFD6"/><stop offset="0.45" stop-color="#FFA726"/><stop offset="1" stop-color="#935000"/>
+      <stop stop-color="#E0FBFF"/><stop offset="0.45" stop-color="#38BDF8"/><stop offset="1" stop-color="#0B4A6F"/>
     </radialGradient>
     <radialGradient id="r3" cx="35%" cy="30%" r="75%">
-      <stop stop-color="#FFE2D9"/><stop offset="0.45" stop-color="#FF7043"/><stop offset="1" stop-color="#8F3213"/>
+      <stop stop-color="#F1E9FE"/><stop offset="0.45" stop-color="#A855F7"/><stop offset="1" stop-color="#4C1D95"/>
     </radialGradient>
     <radialGradient id="r4" cx="35%" cy="30%" r="75%">
-      <stop stop-color="#FFE3EC"/><stop offset="0.45" stop-color="#F06292"/><stop offset="1" stop-color="#8E1F46"/>
+      <stop stop-color="#FCE7FE"/><stop offset="0.45" stop-color="#E879F9"/><stop offset="1" stop-color="#701A75"/>
     </radialGradient>
     <radialGradient id="r5" cx="35%" cy="30%" r="75%">
-      <stop stop-color="#F3E1F7"/><stop offset="0.45" stop-color="#BA68C8"/><stop offset="1" stop-color="#5E2569"/>
+      <stop stop-color="#D1FAE5"/><stop offset="0.45" stop-color="#34D399"/><stop offset="1" stop-color="#064E3B"/>
     </radialGradient>
     <radialGradient id="r6" cx="35%" cy="30%" r="75%">
-      <stop stop-color="#E6F4FF"/><stop offset="0.45" stop-color="#64B5F6"/><stop offset="1" stop-color="#124F88"/>
+      <stop stop-color="#FEF3C7"/><stop offset="0.45" stop-color="#FBBF24"/><stop offset="1" stop-color="#78350F"/>
     </radialGradient>
     <radialGradient id="r7" cx="35%" cy="30%" r="75%">
-      <stop stop-color="#EFF4F6"/><stop offset="0.45" stop-color="#90A4AE"/><stop offset="1" stop-color="#3B4C55"/>
+      <stop stop-color="#F1F5F9"/><stop offset="0.45" stop-color="#94A3B8"/><stop offset="1" stop-color="#334155"/>
     </radialGradient>
 
     <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
@@ -282,7 +283,7 @@ _DEFS = """  <defs>
     </clipPath>
   </defs>"""
 
-_HEADER = """  <text x="32" y="50" fill="#D4AF37" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="6">GOLD ACHIEVEMENTS</text>
+_HEADER = """  <text x="32" y="50" fill="#F75C7E" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="6">NEON ACHIEVEMENTS</text>
   <text x="968" y="50" text-anchor="end" fill="#6B7280" font-family="'Fira Code', Consolas, monospace" font-size="12">@bilhaqschrodinger</text>
   <rect x="32" y="66" width="936" height="1" fill="url(#goldLine)"/>"""
 

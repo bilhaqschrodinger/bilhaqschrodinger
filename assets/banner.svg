@@ -1,0 +1,59 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bilhaq Zouvary - Cyber Security Analyst">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0B0F"/>
+      <stop offset="0.5" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#0B0B0F"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFD1DC"/>
+      <stop offset="0.35" stop-color="#F75C7E"/>
+      <stop offset="0.7" stop-color="#C026D3"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#F75C7E" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(950 150) rotate(90) scale(360)">
+      <stop stop-color="#F75C7E" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#F75C7E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 20) rotate(45) scale(300)">
+      <stop stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#F75C7E" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <circle cx="950" cy="150" r="360" fill="url(#glow)"/>
+  <circle cx="120" cy="20" r="300" fill="url(#glow2)"/>
+
+  <!-- left accent bar -->
+  <rect x="64" y="92" width="3" height="116" rx="1.5" fill="url(#neon)"/>
+
+  <text x="92" y="112" fill="#F75C7E" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="5">Cyber Security Analyst</text>
+  <text x="88" y="172" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">Bilhaq <tspan fill="url(#neon)">Zouvary</tspan></text>
+  <text x="90" y="206" fill="#A3A3A3" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400">Hunting web vulnerabilities, assessing risk, and sharing what I learn.</text>
+
+  <!-- neon monogram ring -->
+  <g transform="translate(980,150)">
+    <circle r="92" fill="none" stroke="url(#neon)" stroke-width="1" opacity="0.35"/>
+    <circle r="70" fill="none" stroke="url(#neon)" stroke-width="1" opacity="0.25" stroke-dasharray="3 7"/>
+    <circle r="92" fill="none" stroke="url(#neon)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="40 538" opacity="0.9">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="92" fill="none" stroke="url(#neon)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="20 558" opacity="0.5">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="20" text-anchor="middle" fill="url(#neon)" font-family="'Segoe UI', Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="2">BZ</text>
+  </g>
+
+  <!-- bottom line -->
+  <rect x="0" y="298" width="1200" height="2" fill="url(#neonLine)"/>
+</svg>

@@ -1,18 +1,22 @@
+<!-- ==================== HEADER ==================== -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/banner-gold.svg" alt="Bilhaq Zouvary — Cyber Security Analyst" width="100%" />
+  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/banner.svg" alt="Bilhaq Zouvary — Cyber Security Analyst" width="100%" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FFD700&center=true&vCenter=true&width=620&lines=Cyber+Security+Analyst;Web+Application+Security;Vulnerability+Assessment+%26+Exploitation;Always+learning+something+new" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Cyber+Security+Analyst;Web+Application+Security;CTF+Player;Always+learning+something+new" alt="Typing SVG" />
   </a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/bilhaqschrodinger"><img src="https://img.shields.io/github/followers/bilhaqschrodinger?label=Followers&style=flat-square&color=F5C518&labelColor=0D1117" alt="Followers"/></a>
-  <a href="https://github.com/bilhaqschrodinger?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbilhaqschrodinger&query=%24.public_repos&label=Repositories&logo=github&style=flat-square&color=D4AF37&labelColor=0D1117" alt="Repositories"/></a>
-  <a href="https://github.com/bilhaqschrodinger?tab=repositories"><img src="https://img.shields.io/github/stars/bilhaqschrodinger?label=Stars&style=flat-square&color=D4AF37&labelColor=0D1117" alt="Stars"/></a>
-  <a href="https://github.com/bilhaqschrodinger"><img src="https://komarev.com/ghpvc/?username=bilhaqschrodinger&label=Profile%20views&color=D4AF37&style=flat-square" alt="Profile views"/></a>
+  <img src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" alt="Debugging Mode" width="140" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/bilhaqschrodinger"><img src="https://img.shields.io/github/followers/bilhaqschrodinger?label=Followers&style=flat-square&color=F75C7E&labelColor=0D1117" alt="Followers"/></a>
+  <a href="https://github.com/bilhaqschrodinger?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbilhaqschrodinger&query=%24.public_repos&label=Repositories&logo=github&style=flat-square&color=38BDF8&labelColor=0D1117" alt="Repositories"/></a>
+  <a href="https://github.com/bilhaqschrodinger?tab=repositories"><img src="https://img.shields.io/github/stars/bilhaqschrodinger?label=Stars&style=flat-square&color=A855F7&labelColor=0D1117" alt="Stars"/></a>
 </div>
 
 <br/>
@@ -28,7 +32,7 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys h
 
 <br/>
 
-## 🚀 Featured work
+## <img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Rocket.png" width="26" height="26" alt="" /> Featured work
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -56,7 +60,7 @@ _Otomatis diperbarui oleh GitHub Actions setiap hari — tidak perlu diedit manu
 
 <br/>
 
-## 📝 CTF write-ups
+## <img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Bug.png" width="26" height="26" alt="" /> CTF write-ups
 
 Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web exploitation.
 
@@ -73,16 +77,32 @@ Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web ex
   <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,spring,tailwind,postgres,docker,opencv,git,prisma,vercel&theme=dark&perline=7" alt="Tech stack" />
 </div>
 
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" alt="Floating Web Tech Stack" width="380" />
+</div>
+
+<br/>
+
+## 📊 Contribution graph
+
+<div align="center">
+  <img src="https://ssr-contributions-svg.vercel.app/_/bilhaqschrodinger?chart=3dbar&gap=0.6&scale=2&flatten=2&animation=wave&animation_duration=4&animation_delay=0.06&animation_amplitude=24&animation_frequency=0.1&animation_wave_center=0_3&format=svg&weeks=34&theme=native" alt="Contribution Graph" width="100%" />
+</div>
+
+<br/>
+
+## 💻 Terminal dashboard
+
+<div align="center">
+  <img src="https://github-terminal-stats-card.vercel.app/api/card?username=bilhaqschrodinger" alt="Terminal Dashboard" width="420" />
+</div>
+
 <br/>
 
 ## 🏆 Trophy cabinet & stats
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/trophy-gold.svg" alt="GitHub achievements: repositories, stars, followers, and language distribution" width="100%" />
-</div>
-
-<div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=bilhaqschrodinger&hide_border=true&background=0D1117&stroke=3D2E00&ring=FFD700&fire=F5C518&currStreakNum=FFFFFF&currStreakLabel=FFD700&sideNums=FFFFFF&sideLabels=E6E6E6&dates=8B949E" alt="GitHub streak"/>
+  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/trophy.svg" alt="GitHub achievements: repositories, stars, followers, and language distribution" width="100%" />
 </div>
 
 <br/>
@@ -99,16 +119,22 @@ Hands-on notes from capture-the-flag challenges — forensics, OSINT, and web ex
 
 <br/>
 
-## 🤝 Let's connect
+## <img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Hand%20Waving.gif" width="26" height="26" alt="" /> Let's connect
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/bilhaq-zouvary-brahmantya-jatmiko-448141293/"><img src="https://img.shields.io/badge/LinkedIn-D4AF37?style=for-the-badge&logo=linkedin&logoColor=0D1117" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/billrizzz/"><img src="https://img.shields.io/badge/Instagram-D4AF37?style=for-the-badge&logo=instagram&logoColor=0D1117" alt="Instagram"/></a>
-  <a href="https://www.tiktok.com/@neptfor"><img src="https://img.shields.io/badge/TikTok-D4AF37?style=for-the-badge&logo=tiktok&logoColor=0D1117" alt="TikTok"/></a>
-  <a href="mailto:billibilhaq@gmail.com"><img src="https://img.shields.io/badge/Email-D4AF37?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="Email"/></a>
-  <a href="https://github.com/bilhaqschrodinger"><img src="https://img.shields.io/badge/GitHub-D4AF37?style=for-the-badge&logo=github&logoColor=0D1117" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/bilhaq-zouvary-brahmantya-jatmiko-448141293/"><img src="https://img.shields.io/badge/LinkedIn-F75C7E?style=for-the-badge&logo=linkedin&logoColor=0D1117" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/billrizzz/"><img src="https://img.shields.io/badge/Instagram-F75C7E?style=for-the-badge&logo=instagram&logoColor=0D1117" alt="Instagram"/></a>
+  <a href="https://www.tiktok.com/@neptfor"><img src="https://img.shields.io/badge/TikTok-F75C7E?style=for-the-badge&logo=tiktok&logoColor=0D1117" alt="TikTok"/></a>
+  <a href="mailto:billibilhaq@gmail.com"><img src="https://img.shields.io/badge/Email-F75C7E?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="Email"/></a>
+  <a href="https://github.com/bilhaqschrodinger"><img src="https://img.shields.io/badge/GitHub-F75C7E?style=for-the-badge&logo=github&logoColor=0D1117" alt="GitHub"/></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://count.getloli.com/get/@bilhaqschrodinger?theme=rule34" alt="Visitor counter" />
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/footer-gold.svg" alt="footer" width="100%" />
+  <img src="https://raw.githubusercontent.com/bilhaqschrodinger/bilhaqschrodinger/main/assets/footer.svg" alt="footer" width="100%" />
 </div>
