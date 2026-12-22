@@ -9,6 +9,7 @@ Usage:
     GITHUB_TOKEN=... python scripts/gen_trophy.py
 """
 
+import base64
 import json
 import os
 import re
@@ -20,6 +21,11 @@ USER = "bilhaqschrodinger"
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "assets", "trophy.svg")
 README = os.path.join(HERE, "..", "README.md")
+FONTS_DIR = os.path.join(HERE, "..", "assets", "fonts")
+FONT_FILES = [
+    ("IBM Plex Sans", "100 700", "ibm-plex-sans-latin-var.woff2"),
+    ("IBM Plex Mono", "700", "ibm-plex-mono-latin-700.woff2"),
+]
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
 
 START = "<!-- LATEST-REPOS:START -->"
@@ -99,6 +105,22 @@ def esc(text):
     return (text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
 
 
+def font_css():
+    """Sisipkan IBM Plex (Sans + Mono) sebagai data URI agar SVG mandiri."""
+    rules = []
+    for family, weight, filename in FONT_FILES:
+        path = os.path.join(FONTS_DIR, filename)
+        if not os.path.exists(path):
+            continue
+        with open(path, "rb") as fh:
+            b64 = base64.b64encode(fh.read()).decode("ascii")
+        rules.append(
+            f"@font-face{{font-family:'{family}';font-style:normal;font-weight:{weight};"
+            f"src:url(data:font/woff2;base64,{b64}) format('woff2');}}"
+        )
+    return f"<style>{''.join(rules)}</style>" if rules else ""
+
+
 def build(repos_count, stars, followers, languages):
     primary = len(languages)
     items = shares(languages)
@@ -115,6 +137,7 @@ def build(repos_count, stars, followers, languages):
         f'xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{esc(aria)}">'
     )
     add(_DEFS)
+    add(font_css())
     add('<rect x="1" y="1" width="998" height="390" rx="18" fill="#0D1117" stroke="#3A2748"/>')
     add('<rect x="1" y="1" width="998" height="390" rx="18" fill="url(#glow)"/>')
     add(_HEADER)
@@ -128,10 +151,10 @@ def build(repos_count, stars, followers, languages):
     for x, value, label, spacing in cards:
         add(_card(x, value, label, spacing))
 
-    add(f'<text x="32" y="236" fill="#8B949E" font-family="\'Segoe UI\', Arial, sans-serif" '
-        f'font-size="11" font-weight="600" letter-spacing="4">LANGUAGE DISTRIBUTION</text>')
+    add(f'<text x="32" y="236" fill="#8B949E" font-family="\'IBM Plex Mono\', Consolas, monospace" '
+        f'font-size="11" font-weight="700" letter-spacing="4">LANGUAGE DISTRIBUTION</text>')
     add(f'<text x="968" y="236" text-anchor="end" fill="#6B7280" '
-        f'font-family="\'Segoe UI\', Arial, sans-serif" font-size="11">'
+        f'font-family="\'IBM Plex Sans\', \'Segoe UI\', Arial, sans-serif" font-size="11">'
         f'across {repos_count} public repositories</text>')
 
     # bar
@@ -165,11 +188,11 @@ def build(repos_count, stars, followers, languages):
         cy = rows[i // 4]
         add(f'<circle cx="{cx}" cy="{cy}" r="5.5" fill="url(#{BEAD[i % 7]})"/>')
         add(f'<text x="{cx + 14}" y="{cy + 4}" fill="#C9D1D9" '
-            f'font-family="\'Segoe UI\', Arial, sans-serif" font-size="12">'
+            f'font-family="\'IBM Plex Sans\', \'Segoe UI\', Arial, sans-serif" font-size="12">'
             f'{esc(name)} <tspan fill="#8B949E">{pct:.1f}%</tspan></text>')
 
     add('<text x="500" y="370" text-anchor="middle" fill="#4B5563" '
-        'font-family="\'Segoe UI\', Arial, sans-serif" font-size="10" letter-spacing="2">'
+        'font-family="\'IBM Plex Mono\', Consolas, monospace" font-weight="700" font-size="10" letter-spacing="2">'
         'PROFILE README · CYBER SECURITY ANALYST</text>')
     add('</svg>')
     return "\n".join(parts) + "\n"
@@ -189,10 +212,10 @@ def _card(x, value, label, spacing):
         f'    <rect x="{x}" y="88" width="222" height="110" rx="14" fill="#0F0F14" stroke="#3A2748"/>\n'
         f'    <circle cx="{icon_cx}" cy="143" r="22" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.85"/>\n'
         f'    <polygon points="{star}" fill="url(#gold)"/>\n'
-        f'    <text x="{num_x}" y="148" fill="url(#gold)" font-family="\'Segoe UI\', Arial, sans-serif" '
-        f'font-size="32" font-weight="800">{value}</text>\n'
-        f'    <text x="{num_x + 1}" y="170" fill="#A3A3A3" font-family="\'Segoe UI\', Arial, sans-serif" '
-        f'font-size="10.5" font-weight="600" letter-spacing="{spacing}">{label}</text>\n'
+        f'    <text x="{num_x}" y="148" fill="url(#gold)" font-family="\'IBM Plex Sans\', \'Segoe UI\', Arial, sans-serif" '
+        f'font-size="32" font-weight="700">{value}</text>\n'
+        f'    <text x="{num_x + 1}" y="170" fill="#A3A3A3" font-family="\'IBM Plex Mono\', Consolas, monospace" '
+        f'font-size="10.5" font-weight="700" letter-spacing="{spacing}">{label}</text>\n'
         f'  </g>'
     )
 
@@ -283,8 +306,8 @@ _DEFS = """  <defs>
     </clipPath>
   </defs>"""
 
-_HEADER = """  <text x="32" y="50" fill="#F75C7E" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="6">NEON ACHIEVEMENTS</text>
-  <text x="968" y="50" text-anchor="end" fill="#6B7280" font-family="'Fira Code', Consolas, monospace" font-size="12">@bilhaqschrodinger</text>
+_HEADER = """  <text x="32" y="50" fill="#F75C7E" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="6">NEON ACHIEVEMENTS</text>
+  <text x="968" y="50" text-anchor="end" fill="#6B7280" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12" font-weight="700">@bilhaqschrodinger</text>
   <rect x="32" y="66" width="936" height="1" fill="url(#goldLine)"/>"""
 
 
