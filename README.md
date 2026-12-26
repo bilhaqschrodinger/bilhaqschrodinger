@@ -50,12 +50,12 @@ I'm **Bilhaq**, a Cyber Security Analyst from **Malang, Indonesia** who enjoys h
 _Otomatis diperbarui oleh GitHub Actions setiap hari — tidak perlu diedit manual._
 
 <!-- LATEST-REPOS:START -->
+- **[stemlab-rx](https://github.com/bilhaqschrodinger/stemlab-rx)** — Open-source AI Music Rebalance & Stem Separation Studio (HTDemucs 4-Stem & 6-Stem) inspired by iZotope RX · Dec 26, 2026 · `Python`
+- **[physink](https://github.com/bilhaqschrodinger/physink)** · Dec 25, 2026 · `Python`
 - **[Focus-Words](https://github.com/bilhaqschrodinger/Focus-Words)** · Dec 22, 2026 · `TypeScript`
 - **[My-Portfolio](https://github.com/bilhaqschrodinger/My-Portfolio)** — Website portofolio pribadi yang dibangun dengan React, Vite, dan Tailwind CSS · Dec 22, 2026 · `JavaScript`
 - **[Gesture-Sticker-Camera-OBS](https://github.com/bilhaqschrodinger/Gesture-Sticker-Camera-OBS)** — Camera OBS Dengan Berbagai Stiker Meme · Dec 17, 2026 · `Python`
 - **[Scavenger_Hunt_Jungoo](https://github.com/bilhaqschrodinger/Scavenger_Hunt_Jungoo)** · Dec 16, 2026
-- **[belajar_marketing](https://github.com/bilhaqschrodinger/belajar_marketing)** — Website belajar marketing gratis dari nol untuk UMKM & seller online Indonesia (10 materi + Checklist PDF siap cetak) · Dec 15, 2026 · `HTML`
-- **[BATIDAO](https://github.com/bilhaqschrodinger/BATIDAO)** — Website Untuk Anggota Batidao Bersahaja · Nov 16, 2026 · `TypeScript`
 <!-- LATEST-REPOS:END -->
 
 <br/>
